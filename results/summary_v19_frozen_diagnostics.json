@@ -1,0 +1,131 @@
+{
+  "soluble_flow": {
+    "n_sol_bg": 767,
+    "n_excl_no_af": 16,
+    "n_after_af": 751,
+    "n_excl_no_gtex": 20,
+    "n_complete_before_len": 731,
+    "n_excl_truncated": 4,
+    "n_clean_soluble": 727
+  },
+  "trans_only_reverse_mr": {
+    "n_proteins_with_grch38_coord": 2902,
+    "n_proteins_with_cis1mb_egfr_iv": 715,
+    "total_cis1mb_egfr_ivs_removed": 763,
+    "n_proteins_with_cis1mb_bun_iv": 232,
+    "total_cis1mb_bun_ivs_removed": 236,
+    "pearson_r_primary_vs_trans_egfr_2905": 0.99989,
+    "pearson_r_primary_vs_trans_bun_2905": 0.99957,
+    "affected_proteins_median_abs_delta_b": 0.00329,
+    "affected_proteins_max_abs_delta_b": 0.16184,
+    "trans_sol_fdr05_pct": 46.68,
+    "trans_mem_fdr05_pct": 46.23,
+    "trans_int_fdr05_pct": 11.9,
+    "trans_compartment_kw_p": 1.3126709296347632e-95,
+    "trans_ext1602_egfr_bun_mirror_r": -0.8243,
+    "trans_clean727_m6_r2": 0.1349
+  },
+  "m6_222iv_bootstrap": {
+    "m6_r2_obs": 0.1344,
+    "m1_r2_obs": 0.0525,
+    "dr2_obs": 0.082,
+    "dr2_boot_med": 0.0778,
+    "dr2_boot_ci95": [
+      0.0538,
+      0.1111
+    ],
+    "dr2_boot_p_gt0": 0.002
+  },
+  "csf_agg_power_cov_calibrated": {
+    "n_proteins": 782,
+    "n_sim": 500,
+    "n_null_calib": 2000,
+    "error_model": "Rademacher random-sign flips across 222 eGFR IVs preserving exact 782x222 Western CSF residual covariance (PC1=16.9%, Galwey N_eff=120.4)",
+    "null_r_sd": 0.073,
+    "cov_calibrated_r_crit_one_sided_0025": 0.137,
+    "cov_calibrated_r_crit_one_sided_005": 0.1224,
+    "scenarios": {
+      "0pct_plasma_effect": {
+        "mean_sim_r": -0.0004,
+        "sd_sim_r": 0.075,
+        "k_pass_one025": 13,
+        "power_cov_calibrated_pct": 2.6,
+        "mc_95ci_cp_pct": [
+          1.4,
+          4.4
+        ],
+        "power_one05_pct": 5.2,
+        "mc_95ci_one05_pct": [
+          3.4,
+          7.5
+        ]
+      },
+      "25pct_plasma_effect": {
+        "mean_sim_r": 0.1954,
+        "sd_sim_r": 0.0772,
+        "k_pass_one025": 390,
+        "power_cov_calibrated_pct": 78.0,
+        "mc_95ci_cp_pct": [
+          74.1,
+          81.6
+        ],
+        "power_one05_pct": 81.8,
+        "mc_95ci_one05_pct": [
+          78.1,
+          85.1
+        ]
+      },
+      "50pct_plasma_effect": {
+        "mean_sim_r": 0.3606,
+        "sd_sim_r": 0.0723,
+        "k_pass_one025": 499,
+        "power_cov_calibrated_pct": 99.8,
+        "mc_95ci_cp_pct": [
+          98.9,
+          100.0
+        ],
+        "power_one05_pct": 100.0,
+        "mc_95ci_one05_pct": [
+          99.3,
+          100.0
+        ]
+      },
+      "100pct_plasma_effect": {
+        "mean_sim_r": 0.6157,
+        "sd_sim_r": 0.0582,
+        "k_pass_one025": 500,
+        "power_cov_calibrated_pct": 100.0,
+        "mc_95ci_cp_pct": [
+          99.3,
+          100.0
+        ],
+        "power_one05_pct": 100.0,
+        "mc_95ci_one05_pct": [
+          99.3,
+          100.0
+        ]
+      }
+    }
+  },
+  "iv_stepwise_flow": {
+    "m179_gws": [
+      101,
+      12,
+      82
+    ],
+    "m187_gws": [
+      97,
+      25,
+      80
+    ],
+    "steiger_med": 166.0,
+    "steiger_iqr": [
+      NaN,
+      NaN
+    ]
+  },
+  "tlr3_ld": {
+    "r2": 0.884426,
+    "d_prime": 0.985595
+  }
+}

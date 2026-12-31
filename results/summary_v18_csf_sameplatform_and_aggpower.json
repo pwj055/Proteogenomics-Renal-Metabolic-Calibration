@@ -1,0 +1,32 @@
+{
+  "same_platform_all222_sd_contrast": {
+    "yang_sd_contrast": 0.1662,
+    "csf_sd_contrast": 0.0961,
+    "delta_yang_minus_csf": 0.0701,
+    "ci95_lo": -0.4381,
+    "ci95_hi": 0.2944,
+    "p_two": 0.7106446776611695
+  },
+  "same_platform_noUMOD221_sd_contrast": {
+    "yang_sd_contrast": 0.0518,
+    "csf_sd_contrast": 0.1887,
+    "delta_yang_minus_csf": -0.1369,
+    "ci95_lo": -0.5008,
+    "ci95_hi": 0.226,
+    "p_two": 0.4877561219390305
+  },
+  "aggregate_782protein_csf_sim_power": {
+    "100pct_plasma_effect": {
+      "mean_sim_r": 0.618,
+      "power_r_gt0_p05": 100.0
+    },
+    "50pct_plasma_effect": {
+      "mean_sim_r": 0.367,
+      "power_r_gt0_p05": 100.0
+    },
+    "25pct_plasma_effect": {
+      "mean_sim_r": 0.192,
+      "power_r_gt0_p05": 93.0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+organ,n,med_egfr_b,pct_egfr_fdr05,med_rh_A
+GI_Pancreas,62,-0.5714,66.1,23.1
+Vascular,30,-0.433,60.0,44.7
+Adipose,16,-0.3972,62.5,40.8
+Brain_Neural,59,-0.3121,47.5,45.7
+Other_Tissue,265,-0.303,48.7,33.5
+Blood_Immune,62,-0.2821,45.2,27.7
+Liver,67,-0.144,29.9,36.7
+Ubiquitous,163,-0.1298,39.9,38.0

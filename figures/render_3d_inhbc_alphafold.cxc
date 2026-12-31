@@ -1,0 +1,14 @@
+# Reproducible matte-shaded AlphaFold DB v6 3D render script (UCSF ChimeraX)
+set bgColor white
+lighting soft
+graphics silhouettes true width 1.5
+open ../../01_raw_data_intake/PlanB_KIReports/alphafold_v16/AF-P55103-F1.pdb.gz
+hide atoms
+hide #1:1-236 cartoons
+show #1:237-352 cartoons
+color #1:237-352 #2A7B6F
+show #1:322 atoms
+style #1:322 stick
+color #1:322 #B83A2D
+view #1:237-352
+save panels_vector/Render3D_INHBC_mature_R322_chimerax.png width 2400 height 1800 supersample 4 transparentBackground true

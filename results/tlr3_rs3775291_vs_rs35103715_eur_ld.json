@@ -1,0 +1,16 @@
+{
+  "rs1": "rs3775291",
+  "rs2": "rs35103715",
+  "population": "1000GENOMES:phase_3:EUR",
+  "raw": [
+    {
+      "population_name": "1000GENOMES:phase_3:EUR",
+      "variation1": "rs3775291",
+      "variation2": "rs35103715",
+      "r2": "0.884426",
+      "d_prime": "0.985595"
+    }
+  ],
+  "r2": 0.884426,
+  "d_prime": 0.985595
+}

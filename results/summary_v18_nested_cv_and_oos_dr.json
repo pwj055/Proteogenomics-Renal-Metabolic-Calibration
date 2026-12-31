@@ -1,0 +1,33 @@
+{
+  "n_clean_soluble": 727,
+  "n_unique_families": 357,
+  "nested_family_cv_r2": 0.101,
+  "nested_family_cv_r": 0.3108,
+  "nested_family_cv_p": 9.655086941630318e-18,
+  "yang_empirical_ceiling_r": 0.3559,
+  "suhre_empirical_ceiling_r": 0.3245,
+  "yang_dr_M6_minus_M1Oligo": {
+    "obs_dr": 0.0614,
+    "ci95_lo": -0.0642,
+    "ci95_hi": 0.1907,
+    "p_two": 0.3728135932033983
+  },
+  "yang_dr_M6_minus_M0Mono": {
+    "obs_dr": 0.0855,
+    "ci95_lo": -0.0467,
+    "ci95_hi": 0.2042,
+    "p_two": 0.19990004997501248
+  },
+  "suhre_dr_M6_minus_M1Oligo": {
+    "obs_dr": -0.0205,
+    "ci95_lo": -0.1661,
+    "ci95_hi": 0.1218,
+    "p_two": 0.7876061969015492
+  },
+  "suhre_dr_M7_minus_M1Oligo": {
+    "obs_dr": 0.0078,
+    "ci95_lo": -0.1215,
+    "ci95_hi": 0.1414,
+    "p_two": 0.9095452273863068
+  }
+}

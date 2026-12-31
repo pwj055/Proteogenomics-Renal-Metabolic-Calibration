@@ -1,0 +1,161 @@
+gene,role,lineage,n_nuclei,pct_detected,mean_log2_cpm1
+INHBC,Ligand (Hepatic Activin C),Distal_CD,20932,0.201,0.0145
+INHBE,Ligand (Hepatic Activin E),Distal_CD,20932,0.043,0.0031
+INHBA,Ligand (Activin A),Distal_CD,20932,0.569,0.0439
+INHBB,Ligand (Activin B),Distal_CD,20932,0.062,0.005
+ACVR1C,Type I Receptor (ALK7),Distal_CD,20932,3.831,0.2929
+ACVR1B,Type I Receptor (ALK4),Distal_CD,20932,47.048,3.8575
+ACVR1,Type I Receptor (ALK2),Distal_CD,20932,36.313,2.9126
+ACVR2A,Type II Receptor (ActRIIA),Distal_CD,20932,30.661,2.4314
+ACVR2B,Type II Receptor (ActRIIB),Distal_CD,20932,9.994,0.7516
+FST,Antagonist (Follistatin),Distal_CD,20932,0.435,0.034
+FSTL3,Antagonist (FSTL3),Distal_CD,20932,4.801,0.3604
+SMAD2,Effector (SMAD2),Distal_CD,20932,51.118,4.2572
+SMAD3,Effector (SMAD3),Distal_CD,20932,52.608,4.5194
+SMAD4,Co-SMAD (SMAD4),Distal_CD,20932,15.727,1.1786
+SMAD7,Inhibitory SMAD (SMAD7),Distal_CD,20932,15.34,1.1702
+SERPINE1,TGF-b/Activin Target (PAI-1),Distal_CD,20932,1.084,0.0846
+INHBC,Ligand (Hepatic Activin C),Endothelial,15686,0.153,0.0126
+INHBE,Ligand (Hepatic Activin E),Endothelial,15686,0.019,0.0015
+INHBA,Ligand (Activin A),Endothelial,15686,0.733,0.0625
+INHBB,Ligand (Activin B),Endothelial,15686,1.511,0.1297
+ACVR1C,Type I Receptor (ALK7),Endothelial,15686,0.893,0.0725
+ACVR1B,Type I Receptor (ALK4),Endothelial,15686,15.115,1.2885
+ACVR1,Type I Receptor (ALK2),Endothelial,15686,15.377,1.3184
+ACVR2A,Type II Receptor (ActRIIA),Endothelial,15686,16.282,1.4017
+ACVR2B,Type II Receptor (ActRIIB),Endothelial,15686,6.885,0.5745
+FST,Antagonist (Follistatin),Endothelial,15686,0.172,0.014
+FSTL3,Antagonist (FSTL3),Endothelial,15686,2.588,0.2167
+SMAD2,Effector (SMAD2),Endothelial,15686,35.828,3.1696
+SMAD3,Effector (SMAD3),Endothelial,15686,27.859,2.4672
+SMAD4,Co-SMAD (SMAD4),Endothelial,15686,10.462,0.8679
+SMAD7,Inhibitory SMAD (SMAD7),Endothelial,15686,13.42,1.1452
+SERPINE1,TGF-b/Activin Target (PAI-1),Endothelial,15686,7.631,0.6971
+INHBC,Ligand (Hepatic Activin C),Lymphoid,4214,0.237,0.0222
+INHBE,Ligand (Hepatic Activin E),Lymphoid,4214,0.024,0.0019
+INHBA,Ligand (Activin A),Lymphoid,4214,0.712,0.0623
+INHBB,Ligand (Activin B),Lymphoid,4214,0.095,0.0081
+ACVR1C,Type I Receptor (ALK7),Lymphoid,4214,1.732,0.1497
+ACVR1B,Type I Receptor (ALK4),Lymphoid,4214,9.184,0.811
+ACVR1,Type I Receptor (ALK2),Lymphoid,4214,13.906,1.2613
+ACVR2A,Type II Receptor (ActRIIA),Lymphoid,4214,14.286,1.3013
+ACVR2B,Type II Receptor (ActRIIB),Lymphoid,4214,3.821,0.3321
+FST,Antagonist (Follistatin),Lymphoid,4214,0.214,0.0174
+FSTL3,Antagonist (FSTL3),Lymphoid,4214,2.729,0.2556
+SMAD2,Effector (SMAD2),Lymphoid,4214,26.341,2.4353
+SMAD3,Effector (SMAD3),Lymphoid,4214,33.009,3.1438
+SMAD4,Co-SMAD (SMAD4),Lymphoid,4214,7.973,0.7022
+SMAD7,Inhibitory SMAD (SMAD7),Lymphoid,4214,5.316,0.4696
+SERPINE1,TGF-b/Activin Target (PAI-1),Lymphoid,4214,1.329,0.1259
+INHBC,Ligand (Hepatic Activin C),Myeloid,3327,0.15,0.0121
+INHBE,Ligand (Hepatic Activin E),Myeloid,3327,0.03,0.0027
+INHBA,Ligand (Activin A),Myeloid,3327,0.721,0.0638
+INHBB,Ligand (Activin B),Myeloid,3327,0.15,0.0116
+ACVR1C,Type I Receptor (ALK7),Myeloid,3327,0.751,0.061
+ACVR1B,Type I Receptor (ALK4),Myeloid,3327,12.894,1.1171
+ACVR1,Type I Receptor (ALK2),Myeloid,3327,15.179,1.3328
+ACVR2A,Type II Receptor (ActRIIA),Myeloid,3327,16.592,1.4775
+ACVR2B,Type II Receptor (ActRIIB),Myeloid,3327,5.741,0.4956
+FST,Antagonist (Follistatin),Myeloid,3327,0.18,0.0143
+FSTL3,Antagonist (FSTL3),Myeloid,3327,2.405,0.2137
+SMAD2,Effector (SMAD2),Myeloid,3327,28.735,2.5905
+SMAD3,Effector (SMAD3),Myeloid,3327,20.048,1.8092
+SMAD4,Co-SMAD (SMAD4),Myeloid,3327,9.107,0.7877
+SMAD7,Inhibitory SMAD (SMAD7),Myeloid,3327,4.689,0.3959
+SERPINE1,TGF-b/Activin Target (PAI-1),Myeloid,3327,1.533,0.1391
+INHBC,Ligand (Hepatic Activin C),Other,37845,0.193,0.0142
+INHBE,Ligand (Hepatic Activin E),Other,37845,0.063,0.005
+INHBA,Ligand (Activin A),Other,37845,1.976,0.1671
+INHBB,Ligand (Activin B),Other,37845,0.161,0.0134
+ACVR1C,Type I Receptor (ALK7),Other,37845,1.736,0.1307
+ACVR1B,Type I Receptor (ALK4),Other,37845,29.15,2.3962
+ACVR1,Type I Receptor (ALK2),Other,37845,21.194,1.7155
+ACVR2A,Type II Receptor (ActRIIA),Other,37845,22.875,1.834
+ACVR2B,Type II Receptor (ActRIIB),Other,37845,7.747,0.593
+FST,Antagonist (Follistatin),Other,37845,0.692,0.0557
+FSTL3,Antagonist (FSTL3),Other,37845,3.639,0.2932
+SMAD2,Effector (SMAD2),Other,37845,40.415,3.4293
+SMAD3,Effector (SMAD3),Other,37845,40.137,3.4661
+SMAD4,Co-SMAD (SMAD4),Other,37845,13.769,1.077
+SMAD7,Inhibitory SMAD (SMAD7),Other,37845,10.247,0.7961
+SERPINE1,TGF-b/Activin Target (PAI-1),Other,37845,3.586,0.3396
+INHBC,Ligand (Hepatic Activin C),Podocyte_PEC,3075,0.26,0.0197
+INHBE,Ligand (Hepatic Activin E),Podocyte_PEC,3075,0.033,0.0028
+INHBA,Ligand (Activin A),Podocyte_PEC,3075,2.439,0.1958
+INHBB,Ligand (Activin B),Podocyte_PEC,3075,1.106,0.0842
+ACVR1C,Type I Receptor (ALK7),Podocyte_PEC,3075,1.236,0.0915
+ACVR1B,Type I Receptor (ALK4),Podocyte_PEC,3075,17.138,1.3358
+ACVR1,Type I Receptor (ALK2),Podocyte_PEC,3075,26.537,2.1246
+ACVR2A,Type II Receptor (ActRIIA),Podocyte_PEC,3075,24.618,1.9469
+ACVR2B,Type II Receptor (ActRIIB),Podocyte_PEC,3075,10.244,0.775
+FST,Antagonist (Follistatin),Podocyte_PEC,3075,0.098,0.0087
+FSTL3,Antagonist (FSTL3),Podocyte_PEC,3075,6.016,0.4563
+SMAD2,Effector (SMAD2),Podocyte_PEC,3075,50.276,4.229
+SMAD3,Effector (SMAD3),Podocyte_PEC,3075,35.772,2.969
+SMAD4,Co-SMAD (SMAD4),Podocyte_PEC,3075,18.146,1.3783
+SMAD7,Inhibitory SMAD (SMAD7),Podocyte_PEC,3075,7.805,0.5838
+SERPINE1,TGF-b/Activin Target (PAI-1),Podocyte_PEC,3075,2.244,0.1803
+INHBC,Ligand (Hepatic Activin C),Proximal_Tubule,43268,0.347,0.0295
+INHBE,Ligand (Hepatic Activin E),Proximal_Tubule,43268,0.062,0.005
+INHBA,Ligand (Activin A),Proximal_Tubule,43268,1.022,0.0863
+INHBB,Ligand (Activin B),Proximal_Tubule,43268,0.113,0.0094
+ACVR1C,Type I Receptor (ALK7),Proximal_Tubule,43268,1.833,0.1467
+ACVR1B,Type I Receptor (ALK4),Proximal_Tubule,43268,26.269,2.1881
+ACVR1,Type I Receptor (ALK2),Proximal_Tubule,43268,36.253,3.1378
+ACVR2A,Type II Receptor (ActRIIA),Proximal_Tubule,43268,18.365,1.4967
+ACVR2B,Type II Receptor (ActRIIB),Proximal_Tubule,43268,12.737,1.0235
+FST,Antagonist (Follistatin),Proximal_Tubule,43268,0.111,0.0097
+FSTL3,Antagonist (FSTL3),Proximal_Tubule,43268,9.638,0.7972
+SMAD2,Effector (SMAD2),Proximal_Tubule,43268,31.289,2.6469
+SMAD3,Effector (SMAD3),Proximal_Tubule,43268,41.747,3.7091
+SMAD4,Co-SMAD (SMAD4),Proximal_Tubule,43268,10.384,0.8246
+SMAD7,Inhibitory SMAD (SMAD7),Proximal_Tubule,43268,7.913,0.631
+SERPINE1,TGF-b/Activin Target (PAI-1),Proximal_Tubule,43268,1.278,0.1159
+INHBC,Ligand (Hepatic Activin C),Stromal_VSMC,10139,0.118,0.0104
+INHBE,Ligand (Hepatic Activin E),Stromal_VSMC,10139,0.059,0.0049
+INHBA,Ligand (Activin A),Stromal_VSMC,10139,13.611,1.1984
+INHBB,Ligand (Activin B),Stromal_VSMC,10139,0.138,0.0121
+ACVR1C,Type I Receptor (ALK7),Stromal_VSMC,10139,1.42,0.1189
+ACVR1B,Type I Receptor (ALK4),Stromal_VSMC,10139,18.749,1.6096
+ACVR1,Type I Receptor (ALK2),Stromal_VSMC,10139,21.235,1.833
+ACVR2A,Type II Receptor (ActRIIA),Stromal_VSMC,10139,26.235,2.3174
+ACVR2B,Type II Receptor (ActRIIB),Stromal_VSMC,10139,6.44,0.538
+FST,Antagonist (Follistatin),Stromal_VSMC,10139,2.732,0.2259
+FSTL3,Antagonist (FSTL3),Stromal_VSMC,10139,5.188,0.4361
+SMAD2,Effector (SMAD2),Stromal_VSMC,10139,28.839,2.5151
+SMAD3,Effector (SMAD3),Stromal_VSMC,10139,26.886,2.3662
+SMAD4,Co-SMAD (SMAD4),Stromal_VSMC,10139,11.697,0.9671
+SMAD7,Inhibitory SMAD (SMAD7),Stromal_VSMC,10139,11.283,0.952
+SERPINE1,TGF-b/Activin Target (PAI-1),Stromal_VSMC,10139,13.058,1.342
+INHBC,Ligand (Hepatic Activin C),TAL,25477,0.224,0.0166
+INHBE,Ligand (Hepatic Activin E),TAL,25477,0.039,0.0029
+INHBA,Ligand (Activin A),TAL,25477,0.487,0.0381
+INHBB,Ligand (Activin B),TAL,25477,0.204,0.0146
+ACVR1C,Type I Receptor (ALK7),TAL,25477,1.641,0.1217
+ACVR1B,Type I Receptor (ALK4),TAL,25477,47.765,3.9214
+ACVR1,Type I Receptor (ALK2),TAL,25477,36.629,2.9517
+ACVR2A,Type II Receptor (ActRIIA),TAL,25477,30.812,2.4476
+ACVR2B,Type II Receptor (ActRIIB),TAL,25477,12.388,0.9366
+FST,Antagonist (Follistatin),TAL,25477,0.086,0.0065
+FSTL3,Antagonist (FSTL3),TAL,25477,5.805,0.4408
+SMAD2,Effector (SMAD2),TAL,25477,50.473,4.1968
+SMAD3,Effector (SMAD3),TAL,25477,43.8,3.6594
+SMAD4,Co-SMAD (SMAD4),TAL,25477,18.032,1.3592
+SMAD7,Inhibitory SMAD (SMAD7),TAL,25477,16.258,1.2401
+SERPINE1,TGF-b/Activin Target (PAI-1),TAL,25477,1.264,0.1004
+INHBC,Ligand (Hepatic Activin C),Thin_Limb,8884,0.214,0.0162
+INHBE,Ligand (Hepatic Activin E),Thin_Limb,8884,0.079,0.0062
+INHBA,Ligand (Activin A),Thin_Limb,8884,0.293,0.0229
+INHBB,Ligand (Activin B),Thin_Limb,8884,0.18,0.0129
+ACVR1C,Type I Receptor (ALK7),Thin_Limb,8884,1.632,0.1276
+ACVR1B,Type I Receptor (ALK4),Thin_Limb,8884,36.256,2.9576
+ACVR1,Type I Receptor (ALK2),Thin_Limb,8884,32.722,2.6851
+ACVR2A,Type II Receptor (ActRIIA),Thin_Limb,8884,25.27,2.041
+ACVR2B,Type II Receptor (ActRIIB),Thin_Limb,8884,12.855,1.0006
+FST,Antagonist (Follistatin),Thin_Limb,8884,0.799,0.0625
+FSTL3,Antagonist (FSTL3),Thin_Limb,8884,2.465,0.1872
+SMAD2,Effector (SMAD2),Thin_Limb,8884,51.463,4.3737
+SMAD3,Effector (SMAD3),Thin_Limb,8884,57.654,5.2098
+SMAD4,Co-SMAD (SMAD4),Thin_Limb,8884,16.175,1.2606
+SMAD7,Inhibitory SMAD (SMAD7),Thin_Limb,8884,18.46,1.4591
+SERPINE1,TGF-b/Activin Target (PAI-1),Thin_Limb,8884,1.126,0.0899

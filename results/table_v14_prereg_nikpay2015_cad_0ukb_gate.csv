@@ -1,0 +1,3 @@
+gene,cad_cohort,snp_used,n_coloc_snps,mr_beta_logOR,mr_se,mr_z,mr_p,PP_H3,PP_H4,note
+INHBC,Nikpay2015_CARDIoGRAMplusC4D_0pctUKB,rs3741414,1644,0.02383,0.02389,0.997,0.31857387831072137,0.1291,0.0086,exact lead matched
+SOD3,Nikpay2015_CARDIoGRAMplusC4D_0pctUKB,rs699473,3068,0.03834,0.04052,0.946,0.3441365482735148,0.0714,0.007,lead rs1799895 absent in Nikpay2015; used top overlapping rs699473

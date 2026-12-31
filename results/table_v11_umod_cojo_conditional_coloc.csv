@@ -1,0 +1,5 @@
+gene,outcome,n_snps_1kg,n_cond_r_lt_09,uncond_H3,uncond_H4,cojo_out_cond_H3,cojo_out_cond_H4,cojo_dual_cond_H3,cojo_dual_cond_H4,cond_out_lead,cond_out_lead_Z,cond_lead_r2_with_UMOD_rs12917707
+UMOD,Winkler2022_eGFR_DM,829,828,1.0,0.0,0.0204,0.9796,0.0076,0.9924,rs34356953,8.02,0.982
+UMOD,Winkler2022_eGFR_nonDM,829,828,0.006,0.994,0.004,0.996,1.0,0.0,rs28362063,12.49,1.0
+UMOD,Stanzick2021_eGFRcrea,919,918,1.0,0.0,1.0,0.0,1.0,0.0,rs13329952,8.91,0.9166
+UMOD,FinnGen_N14_CHRONKIDNEYDIS,989,988,1.0,0.0,0.0922,0.0267,0.0921,0.0285,rs7203451,3.5,0.5424

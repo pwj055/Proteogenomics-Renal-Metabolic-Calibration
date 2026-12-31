@@ -1,0 +1,22 @@
+{
+  "n_soluble_clean": 727,
+  "r_adipose_vs_artery": 0.915,
+  "r_adipose_vs_lung": 0.85,
+  "r_adipose_vs_fibroblast": 0.775,
+  "m6_r2": 0.1344,
+  "m6_plus_stromal_r2": 0.1742,
+  "m6_adipose_beta_raw": -0.05454,
+  "m6_plus_stromal_adipose_beta_raw": -0.03189,
+  "adipose_beta_attenuation_pct": 41.5,
+  "m6_adipose_t_wls": -4.851,
+  "m6_adipose_p_wls": 1.5059807161191386e-06,
+  "m6_plus_stromal_adipose_t_wls": -2.021,
+  "m6_plus_stromal_adipose_p_wls": 0.043644077204066115,
+  "adipose_t_attenuation_pct": 58.3,
+  "m6_plus_stromal_adipose_t_fam_cluster": -1.939,
+  "m6_plus_stromal_adipose_p_fam_cluster": 0.05245884865741287,
+  "m6_plus_stromal_artery_t_wls": -2.929,
+  "m6_plus_stromal_fibro_t_wls": 2.881,
+  "m6_plus_stromal_lung_t_wls": 0.737,
+  "m6_plus_stromal_gi_t_wls": -4.234
+}

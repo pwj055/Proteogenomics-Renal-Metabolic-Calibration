@@ -1,0 +1,6 @@
+stage,eGFRcrea_Wuttke,BUN_Wuttke,T2D_FinnGenR12,BMI_GIANT2015,Total_Union_Panel,rule
+1_Per_GWAS_Clumped_Univariable_Leads,222.0,70.0,41.0,82.0,345.0,"Per-GWAS independent leads (P<5e-8, r^2<0.001, 10 Mb); 218/222 eGFR excl. 5 crea loci; 66/70 BUN excl. 5 urea loci"
+2_Primary_Common_179_MVMR3_Panel,101.0,0.0,12.0,82.0,179.0,Strict rsID intersection present across all 3 exposure summary files (conditional F: 35.35 / 12.04 / 17.02)
+3_Jointly_503EUR_LD_Pruned_174_Sensitivity,96.0,0.0,12.0,78.0,174.0,Primary 179 jointly pruned to pairwise 503-EUR r^2 < 0.01 (5 cross-exposure pairs pruned)
+4_Conditional_F_Matched_187_Sensitivity,97.0,0.0,25.0,80.0,187.0,GRCh38/GRCh37 coordinate-matched union (+13 FinnGen T2D leads) + joint r^2<0.01 pruning (F: 35.28 / 23.37 / 23.52)
+5_Per_Protein_Steiger_Filtered_179_Panel,,,,,166.0,"Per-protein Steiger direction filter across 2,905 proteins (median=166, IQR=nan-nan)"

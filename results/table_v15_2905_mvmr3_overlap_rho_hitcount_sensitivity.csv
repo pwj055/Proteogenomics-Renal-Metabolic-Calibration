@@ -1,0 +1,6 @@
+model,rho_egfr_bmi,n_t2d_fdr05,n_bmi_fdr05,r_beta_t2d_vs_primary,med_se_ratio_vs_primary,inhbc_fdr05
+Primary_WLS_MVMR3 (no EIV),,20,469,1.0,1.0,True
+EIV_Overlap_Sensitivity,-0.2,20,467,1.0,1.0004,True
+EIV_Overlap_Sensitivity,0.0,20,467,1.0,1.0004,True
+EIV_Overlap_Sensitivity,0.2,20,467,1.0,1.0004,True
+EIV_Overlap_Sensitivity,0.3,20,467,1.0,1.0004,True

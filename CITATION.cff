@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Proteome-Wide Genetic Calibration of Kidney-Function and Adiposity Gradients Across Biofluids, Molecular Features, and the 12q13.3 INHBC Locus"
+message: "If you use this calibration atlas or codebase, please cite this work."
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Liming
+  - family-names: Xu
+    given-names: Yao
+  - family-names: Jiang
+    given-names: Peiwu
+    orcid: "https://orcid.org/0000-0002-5262-3424"
+    email: "pwj055@126.com"
+license: MIT
+version: "2.2.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/pwj055/Proteogenomics-Renal-Metabolic-Calibration"

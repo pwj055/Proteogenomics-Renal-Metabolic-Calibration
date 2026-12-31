@@ -1,0 +1,94 @@
+{
+  "n_paired": 782,
+  "n_boot": 2000,
+  "galwey_neff_yang_plasma": 154.4,
+  "pc1_pct_yang_plasma": 6.19,
+  "galwey_neff_western_csf": 120.4,
+  "pc1_pct_western_csf": 16.93,
+  "all_222iv_bootstrap": {
+    "delta_r_plasma_minus_csf": {
+      "obs": 0.1745,
+      "boot_mean": 0.1184,
+      "ci95_lo": -0.051,
+      "ci95_hi": 0.2658,
+      "p_two_sided": 0.1629185407296352
+    },
+    "delta_sol_int_iqr_plasma_minus_csf": {
+      "obs": 0.1014,
+      "boot_mean": -0.0317,
+      "ci95_lo": -0.3539,
+      "ci95_hi": 0.2838,
+      "p_two_sided": 0.8615692153923038
+    },
+    "delta_sign_conc_plasma_minus_csf": {
+      "obs": 0.1632,
+      "boot_mean": 0.1267,
+      "ci95_lo": -0.1172,
+      "ci95_hi": 0.3305,
+      "p_two_sided": 0.2818590704647676
+    }
+  },
+  "excl_rs77924615_221iv_bootstrap": {
+    "delta_r_plasma_minus_csf": {
+      "obs": 0.1287,
+      "boot_mean": 0.0873,
+      "ci95_lo": -0.0682,
+      "ci95_hi": 0.2334,
+      "p_two_sided": 0.2638680659670165
+    },
+    "delta_sol_int_iqr_plasma_minus_csf": {
+      "obs": -0.0872,
+      "boot_mean": -0.0852,
+      "ci95_lo": -0.3959,
+      "ci95_hi": 0.2303,
+      "p_two_sided": 0.6136931534232883
+    },
+    "delta_sign_conc_plasma_minus_csf": {
+      "obs": 0.0753,
+      "boot_mean": 0.057,
+      "ci95_lo": -0.1381,
+      "ci95_hi": 0.2385,
+      "p_two_sided": 0.6046976511744128
+    }
+  },
+  "olink_vs_csf_all222_sol_int": {
+    "olink_minus_csf_sol_int_sd": {
+      "obs": 0.2987,
+      "ci95_lo": -0.0478,
+      "ci95_hi": 0.5047,
+      "p_two_sided": 0.10094952523738131
+    },
+    "olink_minus_csf_sol_int_iqr": {
+      "obs": 0.5285,
+      "ci95_lo": 0.2013,
+      "ci95_hi": 0.6809,
+      "p_two_sided": 0.0029985007496251873
+    }
+  },
+  "olink_vs_csf_noUMOD221_sol_int": {
+    "olink_minus_csf_sol_int_sd": {
+      "obs": 0.259,
+      "ci95_lo": -0.0755,
+      "ci95_hi": 0.4747,
+      "p_two_sided": 0.14292853573213393
+    },
+    "olink_minus_csf_sol_int_iqr": {
+      "obs": 0.5,
+      "ci95_lo": 0.1794,
+      "ci95_hi": 0.6677,
+      "p_two_sided": 0.0009995002498750624
+    }
+  },
+  "bmi_82iv_yang_vs_csf_all782_dr": {
+    "obs": 0.1796,
+    "ci95_lo": 0.0314,
+    "ci95_hi": 0.2189,
+    "p_two_sided": 0.010994502748625687
+  },
+  "bmi_82iv_yang_vs_csf_sig121_dr": {
+    "obs": 0.3137,
+    "ci95_lo": 0.0642,
+    "ci95_hi": 0.4327,
+    "p_two_sided": 0.013993003498250875
+  }
+}
