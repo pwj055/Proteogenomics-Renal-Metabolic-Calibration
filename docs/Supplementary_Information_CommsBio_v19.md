@@ -67,7 +67,9 @@ To audit implementation consistency across software ecosystems, `verify_v19_inde
 
 ---
 
-## Index of Open Supplementary Tables (GitHub Repository)
+## Index of Open Supplementary Tables (GitHub & Zenodo Archive)
+
+All open summary tables and scripts listed below are deposited at https://github.com/pwj055/Proteogenomics-Renal-Metabolic-Calibration and permanently archived on Zenodo (https://doi.org/10.5281/zenodo.25840503).
 
 - **Supplementary Table S1:** `table_v13_proteome_2905_calibration_resource.csv`, `table_v14_proteome_2905_noCreaLoci_egfr.csv`, & `table_v19_proteome_2905_trans_only_cis1mb_excl.csv`.
 - **Supplementary Table S2:** `table_v18_alphafold_model_proxies_master.csv`, `table_v19_soluble_767_to_727_exclusion_ledger.csv`, `table_v19_m6_222iv_snpblock_bootstrap.csv`, `table_v18_alphafold_length_audit.csv`, `table_v18_model_proxies_cv_oos_ceiling.csv`, `table_v18_m6_coefficients_clustered_logSE.csv`, `table_v18_confounding_sensitivities_727.csv`, `table_v18_sub65_charge_tost_exploratory.csv`, `table_v18_dkd24_fixed_3d_proxies.csv`, `summary_v18_nested_cv_and_oos_dr.json`, `table_v17_gtex_organ_summary.csv`, `summary_v19_adipose_stromal_727.json`, & `table_v15_pi_tost_and_kw_audit.csv`.

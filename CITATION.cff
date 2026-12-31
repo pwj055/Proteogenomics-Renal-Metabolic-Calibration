@@ -12,6 +12,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-5262-3424"
     email: "pwj055@126.com"
 license: MIT
-version: "2.2.0"
+version: "1.0.0"
+doi: "10.5281/zenodo.25840503"
 date-released: "2026-12-31"
 repository-code: "https://github.com/pwj055/Proteogenomics-Renal-Metabolic-Calibration"

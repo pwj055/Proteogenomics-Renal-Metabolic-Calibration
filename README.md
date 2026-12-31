@@ -1,6 +1,7 @@
 # Proteome-Wide Genetic Calibration of Kidney-Function and Adiposity Gradients Across Biofluids, Molecular Features, and the 12q13.3 *INHBC* Locus
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840503.svg)](https://doi.org/10.5281/zenodo.25840503)
 
 Open data, 2,905-protein genetic and molecular calibration tables, `trans-only` (±1 Mb cis-excluded) reverse MR sensitivities, matched-protein plasma-versus-CSF biofluid comparator audits, 14-variant non-coding `12q13.3` locus Mendelian randomization diagnostics, Zou 2022 `estimate_s_rss` LD-consistency diagnostics, and cross-language Python 3.14 / CRAN R 4.6.1 verification scripts accompanying:
 
