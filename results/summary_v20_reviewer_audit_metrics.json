@@ -1,0 +1,89 @@
+{
+  "reverse_mr_sensitivity_2905": {
+    "n_total": 2905,
+    "n_fdr05": 919,
+    "pearson_r_ivw_vs_wm": 0.9643,
+    "spearman_rho_ivw_vs_wm": 0.8974,
+    "fdr05_sign_concordance_wm_pct": 100.0,
+    "pearson_r_ivw_vs_egger": 0.9063,
+    "spearman_rho_ivw_vs_egger": 0.7743,
+    "fdr05_sign_concordance_egger_pct": 99.3,
+    "pearson_r_sf_vs_unfilt": 0.9631,
+    "cochran_q_p05_pct": 4.0,
+    "egger_intercept_p05_pct": 14.3,
+    "egger_intercept_median_p": 0.357,
+    "egger_intercept_fdr05_count": 46,
+    "compartmental_wm": {
+      "n_sol": 767,
+      "n_mem": 835,
+      "n_int": 1261,
+      "med_sol": -0.333,
+      "med_mem": -0.294,
+      "med_int": -0.084,
+      "kw_p": 2.7420892339363728e-61
+    },
+    "compartmental_egger": {
+      "n_sol": 767,
+      "n_mem": 835,
+      "n_int": 1261,
+      "med_sol": -0.48,
+      "med_mem": -0.436,
+      "med_int": -0.226,
+      "kw_p": 4.871200216676512e-37
+    },
+    "compartmental_ivw_egger_int_null": {
+      "n_sol": 630,
+      "n_mem": 665,
+      "n_int": 1166,
+      "med_sol": -0.207,
+      "med_mem": -0.169,
+      "med_int": -0.003,
+      "kw_p": 3.9002036746463515e-63
+    }
+  },
+  "rh_proxy_collinearity_and_formula_sensitivity_727": {
+    "n_clean_soluble": 727,
+    "r_log10_rh_vs_log10_oligo_mw": 0.764,
+    "r_log10_rh_vs_log10_raw_rg": 0.955,
+    "r_log10_raw_rg_vs_log10_oligo_mw": 0.674,
+    "m6_primary_scaled_rh": {
+      "in_sample_r2_pct": 13.44,
+      "cv10x10_r2_mean_pct": 10.51,
+      "fam_cv_r2_pct": 8.9,
+      "size_col_t_fam_cluster": 4.17,
+      "size_col_p_fam_cluster": 3.080374143491861e-05
+    },
+    "m6_raw_unscaled_monomer_rg": {
+      "in_sample_r2_pct": 12.33,
+      "cv10x10_r2_mean_pct": 9.39,
+      "fam_cv_r2_pct": 7.56,
+      "size_col_t_fam_cluster": 3.03,
+      "size_col_p_fam_cluster": 0.0024081494582928785
+    },
+    "m6_1d_oligo_mw_replacing_rh": {
+      "in_sample_r2_pct": 14.8,
+      "cv10x10_r2_mean_pct": 11.95,
+      "fam_cv_r2_pct": 10.25,
+      "size_col_t_fam_cluster": 5.63,
+      "size_col_p_fam_cluster": 1.8187661775132316e-08
+    }
+  },
+  "inhbe_suhre_ms_precision": {
+    "beta": 0.0013,
+    "se": 0.0508,
+    "ci95_lo": -0.0982,
+    "ci95_hi": 0.1009,
+    "p": 0.9794,
+    "mde_80pct_power_alpha005_sd": 0.1423,
+    "inhbc_ms_beta": 0.1904,
+    "inhbc_ms_ci95_lo": 0.0903,
+    "inhbc_ms_ci95_hi": 0.2905
+  },
+  "forward_288_single_iv_summary": {
+    "n_genes": 18,
+    "snps_per_gene": 1,
+    "f_min": 26.6,
+    "f_median": 1909.9,
+    "f_max": 20044.5
+  }
+}
