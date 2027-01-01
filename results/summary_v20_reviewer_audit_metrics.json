@@ -85,5 +85,33 @@
     "f_min": 26.6,
     "f_median": 1909.9,
     "f_max": 20044.5
+  },
+  "cross_cohort_se_standardized_and_bmi_concordance": {
+    "yang_834_egfr_se_standardized_r": 0.2701,
+    "yang_834_egfr_se_standardized_p": 2.10310258811802e-15,
+    "suhre_601_egfr_se_standardized_r": 0.272,
+    "suhre_601_egfr_se_standardized_p": 1.1743233110076344e-11,
+    "yang_196_oos_se_standardized": {
+      "m1_r": 0.0789,
+      "m1_p": 0.27188477772980174,
+      "m6_r": 0.2099,
+      "m6_p": 0.003143417728597581,
+      "m7_r": 0.2092,
+      "m7_p": 0.0032576512789106097,
+      "dr_m6_minus_m1": 0.1311,
+      "dr_m6_minus_m1_ci95": [
+        -0.0325,
+        0.2859
+      ],
+      "dr_m6_minus_m1_boot_p": 0.1159
+    },
+    "bmi_82iv_univariable_concordance": {
+      "all_782_yang_r": 0.201,
+      "all_782_csf_r": 0.0214,
+      "all_782_delta_r": 0.1796,
+      "sig_121_yang_r": 0.4901,
+      "sig_121_csf_r": 0.1763,
+      "sig_121_delta_r": 0.3138
+    }
   }
 }

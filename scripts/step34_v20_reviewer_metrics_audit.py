@@ -212,6 +212,61 @@ def main():
         "inhbe_suhre_ms_precision": inhbe_stats,
         "forward_288_single_iv_summary": fwd_iv_summary,
     }
+
+    df_y = pd.read_csv(resolve_table("table_v13_yang2025_soma_replication.csv"))
+    df_s = pd.read_csv(resolve_table("table_v13_suhre2025_ms_replication.csv"))
+    df_c = pd.read_csv(resolve_table("table_v16_western2024_csf_reverse_mr.csv"))
+    ry_std, py_std = stats.pearsonr(df_y["olink_egfr_b"], df_y["ext_egfr_b"] / df_y["ext_egfr_se"])
+    rs_std, ps_std = stats.pearsonr(df_s["olink_egfr_b"], df_s["ext_egfr_b"] / df_s["ext_egfr_se"])
+
+    m6_cols = ["log10_rh_eff"] + common_rest
+    m7_cols = ["log10_oligo_mw"] + m6_cols
+    yg_sub = sol.merge(df_y[["protein", "ext_egfr_b", "ext_egfr_se"]], on="protein").reset_index(drop=True)
+    tr_y = sol[~sol["protein"].isin(yg_sub["protein"])].copy()
+    w_try = 1.0 / (tr_y["egfr_sf_se"] ** 2)
+    p_m1 = sm.WLS(tr_y["egfr_sf_b"], sm.add_constant(tr_y[["log10_oligo_mw"]]), weights=w_try).fit().predict(sm.add_constant(yg_sub[["log10_oligo_mw"]])).values
+    p_m6 = sm.WLS(tr_y["egfr_sf_b"], sm.add_constant(tr_y[m6_cols]), weights=w_try).fit().predict(sm.add_constant(yg_sub[m6_cols])).values
+    p_m7 = sm.WLS(tr_y["egfr_sf_b"], sm.add_constant(tr_y[m7_cols]), weights=w_try).fit().predict(sm.add_constant(yg_sub[m7_cols])).values
+    yz = (yg_sub["ext_egfr_b"] / yg_sub["ext_egfr_se"]).values
+    r_m1_z, p_m1_z = stats.pearsonr(p_m1, yz)
+    r_m6_z, p_m6_z = stats.pearsonr(p_m6, yz)
+    r_m7_z, p_m7_z = stats.pearsonr(p_m7, yz)
+    rng_z = np.random.default_rng(2027)
+    dr6_b = np.array([stats.pearsonr(p_m6[ix], yz[ix])[0] - stats.pearsonr(p_m1[ix], yz[ix])[0]
+                      for ix in (rng_z.integers(0, len(yz), size=len(yz)) for _ in range(2000))])
+    p_dr6 = float(min(1.0, 2.0 * min((np.sum(dr6_b <= 0) + 1) / 2001.0, (np.sum(dr6_b >= 0) + 1) / 2001.0)))
+
+    m_pair = df13[["protein", "mvmr3_bmi_b", "mvmr3_bmi_fdr_proteome"]].merge(
+        df_y[["protein", "ext_bmi_b"]], on="protein"
+    ).merge(df_c[["protein", "ext_bmi_b"]], on="protein", suffixes=("_yg", "_csf"))
+    sig121 = m_pair["mvmr3_bmi_fdr_proteome"] < 0.05
+    ry_b782 = float(stats.pearsonr(m_pair["mvmr3_bmi_b"], m_pair["ext_bmi_b_yg"])[0])
+    rc_b782 = float(stats.pearsonr(m_pair["mvmr3_bmi_b"], m_pair["ext_bmi_b_csf"])[0])
+    ry_b121 = float(stats.pearsonr(m_pair.loc[sig121, "mvmr3_bmi_b"], m_pair.loc[sig121, "ext_bmi_b_yg"])[0])
+    rc_b121 = float(stats.pearsonr(m_pair.loc[sig121, "mvmr3_bmi_b"], m_pair.loc[sig121, "ext_bmi_b_csf"])[0])
+
+    out["cross_cohort_se_standardized_and_bmi_concordance"] = {
+        "yang_834_egfr_se_standardized_r": round(float(ry_std), 4),
+        "yang_834_egfr_se_standardized_p": float(py_std),
+        "suhre_601_egfr_se_standardized_r": round(float(rs_std), 4),
+        "suhre_601_egfr_se_standardized_p": float(ps_std),
+        "yang_196_oos_se_standardized": {
+            "m1_r": round(float(r_m1_z), 4), "m1_p": float(p_m1_z),
+            "m6_r": round(float(r_m6_z), 4), "m6_p": float(p_m6_z),
+            "m7_r": round(float(r_m7_z), 4), "m7_p": float(p_m7_z),
+            "dr_m6_minus_m1": round(float(r_m6_z - r_m1_z), 4),
+            "dr_m6_minus_m1_ci95": [round(float(np.percentile(dr6_b, 2.5)), 4), round(float(np.percentile(dr6_b, 97.5)), 4)],
+            "dr_m6_minus_m1_boot_p": round(p_dr6, 4),
+        },
+        "bmi_82iv_univariable_concordance": {
+            "all_782_yang_r": round(ry_b782, 4),
+            "all_782_csf_r": round(rc_b782, 4),
+            "all_782_delta_r": round(ry_b782 - rc_b782, 4),
+            "sig_121_yang_r": round(ry_b121, 4),
+            "sig_121_csf_r": round(rc_b121, 4),
+            "sig_121_delta_r": round(ry_b121 - rc_b121, 4),
+        },
+    }
     os.makedirs(RESULTS_DIR, exist_ok=True)
     out_path = os.path.join(RESULTS_DIR, "summary_v20_reviewer_audit_metrics.json")
     with open(out_path, "w", encoding="utf-8") as f:
